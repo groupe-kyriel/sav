@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SAV Kyriel</title>
+
+  <!-- Nom du raccourci sur l'écran d'accueil -->
+  <meta name="apple-mobile-web-app-title" content="SAV Kyriel">
+  <meta name="application-name" content="SAV Kyriel">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="theme-color" content="#2C5F75">
+
+  <!-- Icônes écran d'accueil -->
+  <link rel="apple-touch-icon" href="icon-sav.png">
+  <link rel="icon" type="image/png" href="icon-sav.png">
+
+  <!-- Redirection (fallback sans JS) -->
+  <meta http-equiv="refresh" content="2; url=https://hmsarl.sharepoint.com/sites/SAVKyrielconstruction/Lists/Suivi%20des%20interventions%20SAV/AllItems.aspx?viewid=ef7805cc%2D53a5%2D4166%2D843e%2Dc88f6b674fdf">
+
+  <style>
+    html,body{height:100%;margin:0}
+    body{
+      display:flex;flex-direction:column;align-items:center;justify-content:center;
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+      background:#2C5F75;color:#fff;text-align:center;padding:24px;
+    }
+    .logo{font-size:34px;font-weight:800;letter-spacing:1px;margin-bottom:6px}
+    .sub{font-size:15px;opacity:.85;margin-bottom:28px}
+    .spin{width:34px;height:34px;border:3px solid rgba(255,255,255,.3);
+      border-top-color:#fff;border-radius:50%;animation:r .8s linear infinite}
+    a{color:#fff;font-size:14px;margin-top:26px;opacity:.9}
+    @keyframes r{to{transform:rotate(360deg)}}
+  </style>
+</head>
+<body>
+  <div class="logo">SAV Kyriel</div>
+  <div class="sub">Ouverture du tableau des interventions&hellip;</div>
+  <div class="spin"></div>
+  <a id="lien" href="#">Ouvrir manuellement</a>
+
+  <script>
+    var url = "https://hmsarl.sharepoint.com/sites/SAVKyrielconstruction/Lists/Suivi%20des%20interventions%20SAV/AllItems.aspx?viewid=ef7805cc%2D53a5%2D4166%2D843e%2Dc88f6b674fdf";
+    document.getElementById("lien").href = url;
+    setTimeout(function(){ location.replace(url); }, 1500);
+  </script>
+</body>
+</html>
