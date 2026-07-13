@@ -3,26 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SAV Payant Kyriel</title>
+  <title>Interventions payantes Kyriel</title>
 
-  <!-- Nom du raccourci sur l'écran d'accueil -->
-  <meta name="apple-mobile-web-app-title" content="SAV Payant">
-  <meta name="application-name" content="SAV Payant">
+  <meta name="apple-mobile-web-app-title" content="Interv. payante">
+  <meta name="application-name" content="Interv. payante">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="theme-color" content="#1A3A4A">
 
-  <!-- Icônes écran d'accueil -->
   <link rel="apple-touch-icon" href="icon-savpayant.png">
   <link rel="icon" type="image/png" href="icon-savpayant.png">
 
-  <!-- ============================================================= -->
-  <!-- REMPLACER l'URL ci-dessous (2 endroits : ici + dans <script>) -->
-  <!-- par l'URL réelle de la liste "Interventions payantes petit    -->
-  <!-- chantier" (Teams > canal Intervention payante > onglet liste  -->
-  <!-- > Ouvrir dans SharePoint > copier la barre d'adresse).        -->
-  <!-- ============================================================= -->
-  <meta http-equiv="refresh" content="0; url=URL_LISTE_PAYANTE_A_REMPLACER">
+  <meta http-equiv="refresh" content="2; url=https://hmsarl.sharepoint.com/sites/SAVKyrielconstruction/Lists/interventions%20payantes/Suiviinterventiontravauxservices.aspx">
 
   <style>
     html,body{height:100%;margin:0}
@@ -40,16 +32,15 @@
   </style>
 </head>
 <body>
-  <div class="logo">SAV Payant</div>
+  <div class="logo">Interv. payante</div>
   <div class="sub">Ouverture du tableau des interventions payantes&hellip;</div>
   <div class="spin"></div>
   <a id="lien" href="#">Ouvrir manuellement</a>
 
   <script>
-    // REMPLACER cette URL par l'URL réelle de la liste payante
-    var url = "URL_LISTE_PAYANTE_A_REMPLACER";
+    var url = "https://hmsarl.sharepoint.com/sites/SAVKyrielconstruction/Lists/interventions%20payantes/Suiviinterventiontravauxservices.aspx";
     document.getElementById("lien").href = url;
-    location.replace(url);
+    setTimeout(function(){ location.replace(url); }, 1500);
   </script>
 </body>
 </html>
